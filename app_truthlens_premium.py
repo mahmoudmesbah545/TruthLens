@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from train_truthlens import transform, sprt  # Reuse original feature pipeline and SPRT unchanged.
