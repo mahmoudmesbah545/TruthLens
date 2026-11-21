@@ -16,8 +16,8 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from train_truthlens import transform, sprt  # Reuse original feature pipeline and SPRT unchanged.
 
-MODEL_PATH = ROOT / "models" / "truthlens_text.pkl"
-METRICS_PATH = ROOT / "results" / "welfake" / "metrics.json"
+MODEL_PATH = ROOT / "truthlens_text.pkl"
+METRICS_PATH = ROOT / "metrics.json"
 
 st.set_page_config(
     page_title="TruthLens · News Intelligence",
