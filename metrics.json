@@ -1,0 +1,17 @@
+{
+  "train_rows": 43181,
+  "valid_rows": 9253,
+  "test_rows": 9254,
+  "test_gnb": {
+    "accuracy": 0.8675167495137238,
+    "macro_f1": 0.863733196481254
+  },
+  "test_sprt": {
+    "coverage": 0.6860816944024206,
+    "decided_accuracy": 0.936525437076705
+  },
+  "majority_accuracy": 0.5559757942511346,
+  "chosen_smoothing": 0.001,
+  "chosen_prior": "balanced",
+  "caveat": "In-dataset benchmark; random split cannot rule out source/style leakage or prove real-world truth verification."
+}
