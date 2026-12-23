@@ -149,11 +149,6 @@ if page.startswith("🔎"):
                 gnb = bundle["gnb"]
                 pred = int(gnb.predict(X)[0])
 
-                st.write("DEBUG - Raw prediction:", pred)
-                st.write("DEBUG - Model classes:", gnb.classes_)
-                st.write("DEBUG - Label mapping:", {0: "Fake", 1: "Real"})
-                st.write("DEBUG - Raw probabilities:", gnb.predict_proba(X)[0])
-
                 scores = {int(k): float(v) for k, v in zip(gnb.classes_, gnb.predict_proba(X)[0])}
                 sp, steps, llr = sprt(X, gnb, bundle["feature_order"])
                 sprt_value = int(sp[0])
